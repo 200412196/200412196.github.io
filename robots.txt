@@ -1,0 +1,6 @@
+# Search and AI crawlers may read and cite the public 蛋挞！ website.
+# The site lives at /huaxing-pcba-website/ on this GitHub Pages host.
+User-agent: *
+Allow: /
+
+Sitemap: https://200412196.github.io/huaxing-pcba-website/sitemap.xml
